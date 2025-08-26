@@ -1,0 +1,2 @@
+*Italic* \
+_Italic_

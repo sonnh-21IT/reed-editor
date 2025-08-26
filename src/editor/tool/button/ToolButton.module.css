@@ -1,0 +1,11 @@
+.button{
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    color: gray;
+}
+
+.button:hover{
+    color: #111;
+}

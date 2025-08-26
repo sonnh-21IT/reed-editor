@@ -1,0 +1,6 @@
+.head{
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 4px;
+}

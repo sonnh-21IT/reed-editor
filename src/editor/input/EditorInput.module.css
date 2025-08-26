@@ -1,0 +1,107 @@
+.inputcontainer{
+    height: 100%;
+    width: 100%;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    border-radius: 6px;
+    flex: 1;
+    margin: 6px;
+    transition: 0.5s;
+    background-color: #f9fafb;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+    position: relative;
+}
+
+/* .editor{
+  padding-bottom: 38px;
+} */
+
+.head{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px;
+}
+
+.tools {
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.5s;
+}
+
+.toolslide{
+  width: 100%;
+  height: calc(100% - 48px);
+  background-color: #f9fafb;
+  z-index: 1001;
+  position: absolute;
+  top: 48px;
+  left: -100%;
+  transition: 0.5s;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  overflow-y: scroll;
+  border-top: 1px solid #c7c7c7;
+}
+
+.toolslide.show{
+  left: 0;
+}
+
+.inputcontainer.expand{
+  flex: 100%;
+  margin-right: 0;
+}
+
+.inputcontainer::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.toast{
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  margin: 12px;
+  border-radius: 4px;
+  bottom: 0;
+  right: 0;
+  color: white;
+  background-color: #007e50;
+  z-index: 1000;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+.searchbar{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 12px 24px;
+  align-items: center;
+  background-color: white;
+  border-radius: 24px;
+  margin: 12px auto;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.searchbar input{
+  border: none;
+  outline: none;
+  flex: 1;
+  background: none;
+}

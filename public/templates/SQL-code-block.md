@@ -1,0 +1,7 @@
+```sql
+SELECT first_name, last_name, email
+FROM users
+WHERE active = true
+ORDER BY last_name ASC
+LIMIT 10;
+```

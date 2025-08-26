@@ -1,0 +1,73 @@
+.container{
+    background-color: f9fafb;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 12px;
+    box-sizing: border-box;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.container .head{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    margin-bottom: 12px;
+}
+
+.container .title{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    line-height: 1;
+}
+
+.container .title div:first-child{
+    font-size: 16px;
+}
+
+.container .title div:last-child{
+    font-size: 14px;
+    color: #0000002a;
+}
+
+.container button{
+    padding: 6px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.container .body{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.container .demo{
+    border-radius: 6px;
+    padding: 12px;
+    background-color: #1e293b;
+}
+
+.container .code{
+    line-height: 1.2;
+    padding: 12px;
+    border-radius: 6px;
+    background-color: white;
+    max-height: 200px;
+    overflow-y: hidden;
+}
+
+.container .code:hover{
+    overflow-y: scroll;
+    overflow-y: overlay;
+}
+
+.container .code pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
